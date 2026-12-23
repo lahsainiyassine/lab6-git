@@ -14,8 +14,6 @@ npm run test:coverage
 
 ## Captures d'écran d'exécution
 
-### 1. Exécution Jest verbose (`3 passed`) et seuils de couverture
-![Exécution Jest verbose (`3 passed`) et seuils de couverture](screenshots/01-tests-jest-verbose.png)
 
 ### 2. Rapport de couverture HTML (`coverage/lcov-report/index.html`)
 ![Rapport de couverture HTML (`coverage/lcov-report/index.html`)](screenshots/02-rapport-couverture-html.png)
